@@ -48,6 +48,10 @@
   background-color: var(--color-primary-500);
 }
 
+a, button {
+  cursor: pointer;
+}
+
 .dark ::selection {
   color: #0f0f0f;
   background-color: var(--color-primary-400);

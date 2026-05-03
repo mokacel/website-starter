@@ -4,8 +4,8 @@
 // Pair with assets/css/theme.css for colors + fonts
 
 export const brand = {
-  name: 'Studio Name',
-  tagline: 'A short, punchy tagline.',
+  name: 'Boilerplate website demo',
+  tagline: 'Your website',
   description: 'A one or two sentence description of what this company does and who they serve.',
   url: 'https://example.com',
 
